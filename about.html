@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="About Bismillah Aafiya Tour & Travels — Expertly crafted pilgrimages for every soul. Trusted Umrah & Hajj travel partner." />
+    <title>About Us | Bismillah Aafiya Tour & Travels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20260801-20" />
+    <style>
+      /* ============================================================
+         ABOUT PAGE — LOCAL SCOPED STYLES (EXACT SCREENSHOT MATCH)
+         ============================================================ */
+
+      .about-page-wrapper {
+        background: #071c22;
+        color: #e8e0d0;
+        font-family: 'Manrope', sans-serif;
+        min-height: 100vh;
+      }
+
+      /* ---- SECTION 1: TALBIYAH HERO ---- */
+      .about-talbiyah-section {
+        text-align: center;
+        padding: 80px 24px 60px;
+        background: #071c22;
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* Subtle ambient radial gradient background — always visible */
+      .about-talbiyah-section::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 70% 60% at 50% 50%,
+          rgba(195, 162, 88, 0.10) 0%,
+          rgba(195, 162, 88, 0.04) 50%,
+          transparent 100%
+        );
+        pointer-events: none;
+      }
+
+      /* Cursor-tracking shimmer layer */
+      .about-talbiyah-section::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          500px circle at var(--tx, 50%) var(--ty, 50%),
+          rgba(195, 162, 88, 0.18),
+          rgba(195, 162, 88, 0.06) 50%,
+          transparent 80%
+        );
+        opacity: 0;
+        transition: opacity 400ms ease;
+        pointer-events: none;
+      }
+      .about-talbiyah-section:hover::after { opacity: 1; }
+      .about-talbiyah-section > * { position: relative; z-index: 1; }
+
+      .talbiyah-divider-top {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 36px;
+      }
+      .talbiyah-divider-top .div-line {
+        width: 80px;
+        height: 1.5px;
+        background: linear-gradient(90deg, transparent, #c3a258, transparent);
+        border-radius: 2px;
+      }
+      .talbiyah-divider-top .div-dot {
+        width: 6px;
+        height: 6px;
+        background: #c3a258;
+        border-radius: 50%;
+      }
+
+      .talbiyah-arabic {
+        font-family: 'Amiri', serif;
+        font-size: clamp(2rem, 4.5vw, 3.2rem);
+        font-weight: 700;
+        color: #f0e8d6;
+        line-height: 1.8;
+        direction: rtl;
+        text-align: center;
+        margin: 0 auto 36px;
+        max-width: 700px;
+      }
+
+      .talbiyah-divider-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 24px;
+      }
+      .talbiyah-divider-bottom .div-line {
+        width: 100px;
+        height: 1.5px;
+        background: linear-gradient(90deg, transparent, #c3a258, transparent);
+      }
+      .talbiyah-divider-bottom .div-diamond {
+        width: 7px;
+        height: 7px;
+        background: #c3a258;
+        transform: rotate(45deg);
+      }
+
+      .talbiyah-translation {
+        font-style: italic;
+        font-size: 1rem;
+        color: rgba(255,255,255,0.55);
+        margin: 0;
+      }
+
+      /* ---- SECTION 2: HERO TAGLINE (cursor gradient) ---- */
+      .about-hero-tagline {
+        text-align: center;
+        padding: 70px 24px 60px;
+        background: #0a2530;
+        position: relative;
+        overflow: hidden;
+        border-top: 1px solid rgba(195,162,88,0.12);
+        border-bottom: 1px solid rgba(195,162,88,0.12);
+      }
+      .about-hero-tagline::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          550px circle at var(--tx, 50%) var(--ty, 50%),
+          rgba(195, 162, 88, 0.18),
+          rgba(195, 162, 88, 0.05) 50%,
+          transparent 80%
+        );
+        opacity: 0;
+        transition: opacity 400ms ease;
+        pointer-events: none;
+      }
+      .about-hero-tagline:hover::after { opacity: 1; }
+      .about-hero-tagline > * { position: relative; z-index: 1; }
+
+      .about-hero-tagline h1 {
+        font-family: 'DM Serif Display', serif;
+        font-size: clamp(2rem, 4.5vw, 3.2rem);
+        font-weight: 400;
+        color: #fff;
+        line-height: 1.25;
+        margin: 0 0 16px;
+        max-width: 680px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .about-hero-tagline h1 .gold-word {
+        color: #c3a258;
+      }
+
+      .about-hero-tagline .hero-sub {
+        font-size: 1rem;
+        color: #c3a258;
+        font-weight: 500;
+        margin: 0;
+      }
+
+      /* ---- SECTION 3: WHY CHOOSE + CTA CARD (CAROUSEL BG) ---- */
+      .about-why-section {
+        padding: 80px 24px 80px;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+        min-height: 520px;
+      }
+
+      /* Carousel slide layers */
+      .about-why-slide {
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        opacity: 0;
+        transition: opacity 1.2s ease;
+        pointer-events: none;
+      }
+      .about-why-slide.is-active { opacity: 1; }
+
+      /* Dark gradient overlay on top of images */
+      .about-why-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          160deg,
+          rgba(10, 30, 36, 0.78) 0%,
+          rgba(16, 50, 60, 0.72) 50%,
+          rgba(10, 25, 30, 0.80) 100%
+        );
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .about-why-inner {
+        position: relative;
+        z-index: 2;
+        max-width: 860px;
+        margin: 0 auto;
+      }
+
+      .about-why-section h2 {
+        font-family: 'DM Serif Display', serif;
+        font-size: clamp(1.8rem, 4vw, 2.8rem);
+        font-weight: 400;
+        color: #ffffff;
+        line-height: 1.25;
+        margin: 0 0 36px;
+        text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+      }
+
+      .about-why-section h2 .gold-word {
+        color: #e2bc64;
+      }
+
+      .about-cta-buttons {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 40px;
+      }
+
+      .btn-book-now {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 14px 36px;
+        border-radius: 8px;
+        background: #c3a258;
+        color: #fff;
+        font-weight: 800;
+        font-size: 1rem;
+        text-decoration: none;
+        border: 2px solid #c3a258;
+        transition: background 200ms, transform 200ms;
+      }
+      .btn-book-now:hover {
+        background: #b08f45;
+        border-color: #b08f45;
+        transform: translateY(-2px);
+        color: #fff;
+      }
+
+      .btn-call-outline {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 14px 36px;
+        border-radius: 8px;
+        background: transparent;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 1rem;
+        text-decoration: none;
+        border: 2px solid rgba(255,255,255,0.7);
+        transition: background 200ms, color 200ms, transform 200ms, border-color 200ms;
+      }
+      .btn-call-outline:hover {
+        background: rgba(255,255,255,0.15);
+        border-color: #e2bc64;
+        color: #e2bc64;
+        transform: translateY(-2px);
+      }
+
+      .about-contact-card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 36px 40px;
+        max-width: 620px;
+        margin: 0 auto;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+        text-align: center;
+      }
+
+      .about-contact-card h3 {
+        font-family: 'DM Serif Display', serif;
+        font-size: 1.35rem;
+        font-weight: 400;
+        color: #1a1a1a;
+        margin: 0 0 6px;
+      }
+
+      .about-contact-card .call-label {
+        font-size: 0.85rem;
+        font-weight: 800;
+        color: #c3a258;
+        letter-spacing: 0.06em;
+        margin-bottom: 20px;
+        display: block;
+      }
+
+      .about-contact-pills {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .about-cpill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 20px;
+        border-radius: 50px;
+        border: 1px solid #e0d9cf;
+        background: #faf8f4;
+        color: #333;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: border-color 200ms, background 200ms, transform 200ms;
+      }
+      .about-cpill:hover {
+        border-color: #c3a258;
+        background: #fff;
+        color: #c3a258;
+        transform: translateY(-2px);
+      }
+      .about-cpill svg {
+        flex-shrink: 0;
+        opacity: 0.7;
+      }
+
+      /* ---- SECTION 4: ABOUT TEXT + MISSION (cursor gradient) ---- */
+      .about-story-section {
+        padding: 80px 24px 80px;
+        background: #0a2530;
+        max-width: 100%;
+        margin: 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        border-top: 1px solid rgba(195,162,88,0.12);
+        border-bottom: 1px solid rgba(195,162,88,0.12);
+      }
+      .about-story-section .story-inner {
+        max-width: 820px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+      }
+      .about-story-section::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          600px circle at var(--tx, 50%) var(--ty, 50%),
+          rgba(195, 162, 88, 0.14),
+          rgba(195, 162, 88, 0.04) 55%,
+          transparent 80%
+        );
+        opacity: 0;
+        transition: opacity 400ms ease;
+        pointer-events: none;
+      }
+      .about-story-section:hover::after { opacity: 1; }
+
+      .about-story-section p {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: rgba(255,255,255,0.78);
+        margin: 0 0 24px;
+      }
+
+      .about-story-section p .gold-word {
+        color: #c3a258;
+        font-weight: 700;
+      }
+
+      .mission-box {
+        background: rgba(195,162,88,0.08);
+        border: 1px solid rgba(195,162,88,0.25);
+        border-left: 4px solid #c3a258;
+        border-radius: 12px;
+        padding: 28px 32px;
+        margin-top: 40px;
+        text-align: left;
+      }
+
+      .mission-box .mission-title {
+        font-weight: 800;
+        font-size: 1.05rem;
+        color: #e2bc64;
+        margin: 0 0 10px;
+      }
+
+      .mission-box .mission-quote {
+        font-style: italic;
+        font-size: 1rem;
+        color: rgba(255,255,255,0.72);
+        line-height: 1.7;
+        margin: 0;
+      }
+
+      /* ---- SECTION 5: WHAT WE OFFER (CURSOR GRADIENT + BG IMAGE) ---- */
+      .about-offers-section {
+        padding: 80px 24px 90px;
+        background: #071c22;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      /* Faint Kaaba image as background watermark */
+      .about-offers-section::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-image: url('assets/makkah-kaaba.png');
+        background-size: 55% auto;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        opacity: 0.045;
+        pointer-events: none;
+      }
+      .about-offers-section > * { position: relative; z-index: 1; }
+
+      .about-offers-section h2 {
+        font-family: 'DM Serif Display', serif;
+        font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+        font-weight: 400;
+        color: #fff;
+        margin: 0 0 50px;
+      }
+
+      .about-offers-section h2 .gold-word {
+        color: #c3a258;
+      }
+
+      .about-offers-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        max-width: 1060px;
+        margin: 0 auto;
+      }
+
+      .offer-card {
+        background: #0e2c38;
+        border: 1px solid rgba(195,162,88,0.2);
+        border-radius: 16px;
+        padding: 32px 22px 28px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        transition: transform 280ms ease, box-shadow 280ms ease, border-color 280ms ease;
+        cursor: default;
+      }
+
+      /* cursor-tracking radial gradient shimmer */
+      .offer-card::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          380px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(195, 162, 88, 0.28),
+          rgba(195, 162, 88, 0.10) 45%,
+          transparent 75%
+        );
+        opacity: 0;
+        transition: opacity 300ms ease;
+        pointer-events: none;
+        z-index: 0;
+        border-radius: inherit;
+      }
+      .offer-card:hover::before { opacity: 1; }
+      .offer-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+        border-color: rgba(195,162,88,0.55);
+      }
+
+      .offer-card > * { position: relative; z-index: 1; }
+
+      .offer-card-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        border: 1px solid #e8dfc9;
+        background: #fdf8ef;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+        color: #c3a258;
+        transition: background 250ms, border-color 250ms;
+      }
+      .offer-card:hover .offer-card-icon {
+        background: linear-gradient(135deg, #fdf0d4, #fae9be);
+        border-color: #c3a258;
+      }
+
+      .offer-card h4 {
+        font-family: 'DM Serif Display', serif;
+        font-size: 1.1rem;
+        font-weight: 400;
+        color: #f0e8d6;
+        margin: 0 0 10px;
+      }
+
+      .offer-card p {
+        font-size: 0.88rem;
+        color: rgba(255,255,255,0.55);
+        line-height: 1.6;
+        margin: 0;
+      }
+
+      /* Responsive */
+      @media (max-width: 900px) {
+        .about-offers-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+      @media (max-width: 560px) {
+        .about-offers-grid { grid-template-columns: 1fr; }
+        .about-contact-card { padding: 28px 20px; }
+        .about-story-section { padding: 60px 16px; }
+        .about-why-section { padding: 50px 16px; }
+        .talbiyah-arabic { font-size: 1.8rem; }
+      }
+    </style>
+  </head>
+  <body class="about-page-wrapper">
+    <!-- Header -->
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="Bismillah Aafiya home">
+        <span class="brand__name"><span>Bismillah</span> <em>Aafiya</em></span>
+        <span class="brand__tagline">Tour &amp; Travels</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="main-nav__link" href="index.html#home">Home</a>
+        <a class="main-nav__link" href="index.html#umrah-packages">Umrah</a>
+        <a class="main-nav__link" href="index.html#hajj-packages">Hajj</a>
+        <a class="main-nav__link" href="index.html#packages">Packages</a>
+        <a class="main-nav__link" href="guide.html">Guide</a>
+        <a class="main-nav__link is-active" href="about.html">About Us</a>
+        <a class="main-nav__link" href="index.html#blog">Stories</a>
+        <a class="main-nav__link" href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ================================================
+           SECTION 1: TALBIYAH ARABIC CALLIGRAPHY
+           ================================================ -->
+      <section class="about-talbiyah-section">
+        <div class="talbiyah-divider-top">
+          <span class="div-line"></span>
+          <span class="div-dot"></span>
+          <span class="div-line"></span>
+        </div>
+
+        <p class="talbiyah-arabic" lang="ar" dir="rtl">
+          لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ<br />
+          لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ<br />
+          إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ<br />
+          لَا شَرِيكَ لَكَ
+        </p>
+
+        <div class="talbiyah-divider-bottom">
+          <span class="div-line"></span>
+          <span class="div-diamond"></span>
+          <span class="div-line"></span>
+        </div>
+
+        <p class="talbiyah-translation">"Here I am, O Allah, here I am."</p>
+      </section>
+
+      <!-- ================================================
+           SECTION 2: HERO TAGLINE
+           ================================================ -->
+      <section class="about-hero-tagline">
+        <h1>Expertly Crafted Pilgrimages for <span class="gold-word">Every Soul</span></h1>
+        <p class="hero-sub">Transforming your dreams into sacred realities</p>
+      </section>
+
+      <!-- ================================================
+           SECTION 3: WHY CHOOSE + CTA CARD (CAROUSEL BG)
+           ================================================ -->
+      <section class="about-why-section" id="about-why-section">
+        <!-- Carousel background slides -->
+        <div class="about-why-slide is-active" style="background-image:url('assets/makkah-kaaba-sunset.png')"></div>
+        <div class="about-why-slide" style="background-image:url('assets/madinah-masjid.png')"></div>
+        <div class="about-why-slide" style="background-image:url('assets/makkah-kaaba.png')"></div>
+        <div class="about-why-slide" style="background-image:url('assets/madinah-green-dome.png')"></div>
+        <!-- Dark gradient overlay -->
+        <div class="about-why-overlay"></div>
+        <div class="about-why-inner">
+          <h2>Why Choose <span class="gold-word">Bismillah Aafiya</span> for Your Umrah Journey?</h2>
+
+          <div class="about-cta-buttons">
+            <a href="index.html#packages" class="btn-book-now">Book Now</a>
+            <a href="tel:+919871470261" class="btn-call-outline">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 3.18 2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.37a16 16 0 006.72 6.72l1.79-1.79a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              Call Now
+            </a>
+          </div>
+
+          <div class="about-contact-card">
+            <h3>Want to Perform Umrah in 2026–27?</h3>
+            <span class="call-label">CALL NOW</span>
+            <div class="about-contact-pills">
+              <a href="mailto:mozzamansari359@gmail.com" class="about-cpill">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+                mozzamansari359@gmail.com
+              </a>
+              <a href="tel:+919871470261" class="about-cpill">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 3.18 2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.37a16 16 0 006.72 6.72l1.79-1.79a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                +91 9871470261
+              </a>
+              <a href="tel:+919311837790" class="about-cpill">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 3.18 2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.37a16 16 0 006.72 6.72l1.79-1.79a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                +91 9311837790
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECTION 4: ABOUT STORY + MISSION
+           ================================================ -->
+      <section class="about-story-section">
+        <div class="story-inner">
+          <p>
+            Umrah is not just a journey — it's a calling. At <span class="gold-word">Bismillah Aafiya</span>, we understand the deep spiritual significance of traveling to the Holy Lands of Makkah and Madinah.
+          </p>
+
+          <p>
+            Our goal is simple: to make your pilgrimage smooth, peaceful, and deeply fulfilling.
+          </p>
+
+          <p>
+            We design each Umrah package with care, ensuring comfort, convenience, and spiritual focus. From flights to hotels, from visas to guided Ziyarat — <span class="gold-word">Bismillah Aafiya</span> takes care of every detail so you can focus entirely on your faith.
+          </p>
+
+          <div class="mission-box">
+            <p class="mission-title">Our Mission</p>
+            <p class="mission-quote">"Our mission is to be your companion and trusted guide on this sacred journey. With Bismillah Aafiya, every pilgrim walks with peace, confidence, and clarity."</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================
+           SECTION 5: WHAT WE OFFER — 4 CARDS
+           ================================================ -->
+      <section class="about-offers-section">
+        <h2>What We <span class="gold-word">Offer</span></h2>
+
+        <div class="about-offers-grid">
+          <!-- Card 1 -->
+          <div class="offer-card">
+            <div class="offer-card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h4>Guarantee Satisfaction</h4>
+            <p>We ensure a smooth, worry-free, fulfilling pilgrimage.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="offer-card">
+            <div class="offer-card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h4>Hassle-Free Planning</h4>
+            <p>Leave the logistics to us — focus on your faith.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="offer-card">
+            <div class="offer-card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M3 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/>
+                <path d="M16 3.13a4 4 0 010 7.75"/>
+                <path d="M21 21v-2a4 4 0 00-3-3.87"/>
+              </svg>
+            </div>
+            <h4>Professional Guidance</h4>
+            <p>Experienced support at every step.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="offer-card">
+            <div class="offer-card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+              </svg>
+            </div>
+            <h4>Comfort and Convenience</h4>
+            <p>Thoughtfully crafted packages to suit your needs.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="rich-site-footer">
+      <div class="container rich-footer-grid">
+        <div class="footer-col footer-col--brand">
+          <a class="brand" href="index.html#home">
+            <span class="brand__name"><span>Bismillah</span> <em>Aafiya</em></span>
+            <span class="brand__tagline">Tour &amp; Travels</span>
+          </a>
+          <p class="footer-brand-desc">
+            Your trusted partner for spiritual journeys. We provide premium Umrah packages with clarity, care, and guidance.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Umrah by City</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#packages">Umrah from Achalpur</a></li>
+            <li><a href="index.html#packages">Umrah from Achhnera</a></li>
+            <li><a href="index.html#packages">Umrah from Adalaj</a></li>
+            <li><a href="index.html#packages" class="gold-link">View All Cities →</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Umrah by Region</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#packages">Umrah from Andaman &amp; Nicobar Islands</a></li>
+            <li><a href="index.html#packages">Umrah from Andhra Pradesh</a></li>
+            <li><a href="index.html#packages">Umrah from Arunachal Pradesh</a></li>
+            <li><a href="index.html#packages" class="gold-link">View All Regions →</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--contact">
+          <h4 class="footer-col-title">Contact Us</h4>
+          <ul class="contact-info-list">
+            <li>
+              <span class="icon">📞</span>
+              <a href="tel:+919871470261">+91 9871470261</a> / <a href="tel:+919311837790">+91 9311837790</a>
+            </li>
+            <li>
+              <span class="icon">✉️</span>
+              <a href="mailto:mozzamansari359@gmail.com">mozzamansari359@gmail.com</a>
+            </li>
+            <li>
+              <span class="icon">📍</span>
+              <div>
+                <strong>Delhi Office</strong><br />
+                New Delhi, New Seemapuri,<br />
+                E Block, E 301
+              </div>
+            </li>
+          </ul>
+
+          <div class="footer-social-icons">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="social-circle-btn social-circle-btn--facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="social-circle-btn social-circle-btn--instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="container flex-between">
+          <p>© 2026 Bismillah Aafiya Tour &amp; Travels. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Actions Stack -->
+    <div class="floating-actions-group">
+      <a href="https://wa.me/919871470261" target="_blank" rel="noopener" class="float-btn float-btn--whatsapp" aria-label="WhatsApp Us">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.84 9.84 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.27-2.42 5.82a8.19 8.19 0 01-5.82 2.42c-1.46 0-2.89-.38-4.14-1.1l-.3-.17-3.08.81.82-3-.19-.31a8.16 8.16 0 01-1.25-4.38c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.23c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43-.14-.01-.3-.01-.46-.01s-.42.06-.64.3c-.22.25-.85.83-.85 2.02s.87 2.34.99 2.5c.13.17 1.72 2.63 4.17 3.68.58.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.22-.16-.47-.29z"/></svg>
+      </a>
+      <a href="tel:+919871470261" class="float-btn float-btn--call" aria-label="Call Advisor">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      </a>
+      <a href="index.html#contact" class="float-btn float-btn--contact" aria-label="Contact Us">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      </a>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span></div>
+
+    <script src="script.js?v=20260801-20"></script>
+    <script>
+      // ---- About Page: Why Choose section BG carousel ----
+      (function() {
+        const slides = document.querySelectorAll('.about-why-slide');
+        if (!slides.length) return;
+        let idx = 0;
+        setInterval(function() {
+          slides[idx].classList.remove('is-active');
+          idx = (idx + 1) % slides.length;
+          slides[idx].classList.add('is-active');
+        }, 4000);
+      })();
+
+      // ---- About Page: Cursor radial gradient on offer cards ----
+      document.querySelectorAll('.offer-card').forEach(function(card) {
+        card.addEventListener('mousemove', function(e) {
+          var rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+        });
+      });
+
+      // ---- About Page: Cursor tracking gradient for full sections ----
+      var gradientSections = [
+        '.about-talbiyah-section',
+        '.about-hero-tagline',
+        '.about-story-section'
+      ];
+      gradientSections.forEach(function(sel) {
+        var el = document.querySelector(sel);
+        if (!el) return;
+        el.addEventListener('mousemove', function(e) {
+          var rect = el.getBoundingClientRect();
+          var x = ((e.clientX - rect.left) / rect.width * 100).toFixed(1) + '%';
+          var y = ((e.clientY - rect.top) / rect.height * 100).toFixed(1) + '%';
+          el.style.setProperty('--tx', x);
+          el.style.setProperty('--ty', y);
+        });
+      });
+    </script>
+  </body>
+</html>

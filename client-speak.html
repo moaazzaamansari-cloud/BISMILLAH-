@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Client Speak — Real pilgrim stories from Bismillah Aafiya Tour & Travels. Hear what our travellers say about their Umrah and Hajj experience." />
+    <title>Client Speak | Bismillah Aafiya Tour & Travels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20260801-21" />
+    <style>
+      body { background: #071c22; font-family: 'Manrope', sans-serif; color: #e8e0d0; }
+
+      /* HERO */
+      .cs-hero {
+        position: relative; min-height: 380px;
+        display: flex; align-items: center; justify-content: center;
+        text-align: center; overflow: hidden; padding: 100px 24px 60px;
+      }
+      .cs-hero__bg { position: absolute; inset: 0; background-image: url('assets/madinah-green-dome.png'); background-size: cover; background-position: center; opacity: 0.32; }
+      .cs-hero__overlay { position: absolute; inset: 0; background: linear-gradient(160deg, rgba(7,28,34,0.82) 0%, rgba(10,40,50,0.68) 100%); }
+      .cs-hero__content { position: relative; z-index: 1; }
+      .cs-hero .kicker { color: #e2bc64; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; display: block; margin-bottom: 16px; }
+      .cs-hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(2.2rem, 5vw, 3.6rem); color: #fff; margin: 0 0 16px; line-height: 1.15; }
+      .cs-hero h1 em { color: #e2bc64; font-style: normal; }
+      .cs-hero p { font-size: 1.05rem; color: rgba(255,255,255,0.82); max-width: 580px; margin: 0 auto 28px; line-height: 1.7; }
+      .cs-rating { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.12); border: 1px solid rgba(195,162,88,0.4); border-radius: 50px; padding: 8px 20px; color: #fff; font-size: 0.92rem; font-weight: 600; }
+      .cs-rating .stars { color: #e2bc64; letter-spacing: 2px; }
+
+      /* STATS */
+      .cs-stats { background: #071c22; padding: 28px 24px; display: flex; align-items: center; justify-content: center; gap: 0; flex-wrap: wrap; }
+      .cs-stat { text-align: center; padding: 16px 40px; border-right: 1px solid rgba(255,255,255,0.08); color: #fff; }
+      .cs-stat:last-child { border-right: none; }
+      .cs-stat strong { display: block; font-family: 'DM Serif Display', serif; font-size: 2.2rem; color: #e2bc64; line-height: 1; margin-bottom: 4px; }
+      .cs-stat span { font-size: 0.82rem; opacity: 0.7; }
+
+      /* FEATURED QUOTE */
+      .cs-featured { padding: 80px 24px; text-align: center; background: #0a2530; border-top: 1px solid rgba(195,162,88,0.15); border-bottom: 1px solid rgba(195,162,88,0.15); }
+      .cs-featured blockquote { font-family: 'DM Serif Display', serif; font-size: clamp(1.3rem, 2.5vw, 1.9rem); font-style: italic; color: #f0e8d6; max-width: 780px; margin: 0 auto 28px; line-height: 1.6; position: relative; padding: 0 20px; }
+      .cs-featured blockquote::before { content: '\201C'; font-size: 6rem; color: #c3a258; opacity: 0.35; position: absolute; left: -10px; top: -30px; line-height: 1; }
+      .cs-featured .cs-cite { font-size: 0.9rem; color: rgba(255,255,255,0.5); font-weight: 600; }
+      .cs-featured .cs-cite strong { color: #e2bc64; }
+
+      /* GRID */
+      .cs-stories-section { padding: 20px 24px 90px; background: #071c22; }
+      .cs-section-header { text-align: center; margin-bottom: 48px; }
+      .cs-section-header .kicker { color: #e2bc64; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; display: block; margin-bottom: 10px; }
+      .cs-section-header h2 { font-family: 'DM Serif Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.6rem); margin: 0; color: #fff; }
+      .cs-section-header h2 em { color: #e2bc64; font-style: normal; }
+      .cs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1080px; margin: 0 auto; }
+
+      /* CARDS */
+      .cs-card { background: #0e2c38; border: 1px solid rgba(195,162,88,0.2); border-radius: 18px; padding: 28px 26px; position: relative; overflow: hidden; transition: transform 280ms ease, box-shadow 280ms ease, border-color 280ms ease; cursor: default; }
+      .cs-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(400px circle at var(--mx,50%) var(--my,50%), rgba(195,162,88,0.22), rgba(195,162,88,0.06) 50%, transparent 75%); opacity: 0; transition: opacity 300ms; pointer-events: none; z-index: 0; }
+      .cs-card:hover::before { opacity: 1; }
+      .cs-card:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(0,0,0,0.35); border-color: rgba(195,162,88,0.55); }
+      .cs-card > * { position: relative; z-index: 1; }
+      .cs-card__stars { color: #e2bc64; font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 14px; }
+      .cs-card__quote { font-size: 0.96rem; line-height: 1.75; color: rgba(255,255,255,0.78); margin: 0 0 20px; font-style: italic; }
+      .cs-card__author { display: flex; align-items: center; gap: 12px; }
+      .cs-card__avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #c3a258, #e2bc64); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 0.85rem; flex-shrink: 0; }
+      .cs-card__name { font-weight: 700; font-size: 0.9rem; color: #f0e8d6; line-height: 1.2; }
+      .cs-card__journey { font-size: 0.78rem; color: #e2bc64; font-weight: 600; margin-top: 2px; }
+      .cs-card__tag { display: inline-block; background: rgba(195,162,88,0.12); border: 1px solid rgba(195,162,88,0.3); color: #e2bc64; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; padding: 3px 10px; border-radius: 50px; margin-bottom: 14px; }
+
+      /* VIDEO CARD */
+      .cs-card--video .cs-video-thumb { width: 100%; height: 140px; background: linear-gradient(135deg, #071c22, #0f2e38); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; position: relative; overflow: hidden; }
+      .cs-card--video .cs-video-thumb img { width: 100%; height: 100%; object-fit: cover; opacity: 0.4; position: absolute; inset: 0; }
+      .cs-play-btn { position: relative; z-index: 1; width: 48px; height: 48px; background: rgba(195,162,88,0.9); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.1rem; cursor: pointer; transition: transform 200ms, background 200ms; }
+      .cs-play-btn:hover { transform: scale(1.1); background: #c3a258; }
+
+      /* CTA */
+      .cs-cta { background: linear-gradient(135deg, #071c22 0%, #0f2e38 100%); padding: 70px 24px; text-align: center; position: relative; overflow: hidden; }
+      .cs-cta::before { content: ''; position: absolute; inset: 0; background-image: url('assets/makkah-kaaba-sunset.png'); background-size: cover; background-position: center; opacity: 0.07; }
+      .cs-cta > * { position: relative; z-index: 1; }
+      .cs-cta h2 { font-family: 'DM Serif Display', serif; font-size: clamp(1.8rem, 4vw, 2.8rem); color: #fff; margin: 0 0 14px; }
+      .cs-cta h2 em { color: #e2bc64; font-style: normal; }
+      .cs-cta p { color: rgba(255,255,255,0.78); max-width: 520px; margin: 0 auto 28px; }
+      .cs-cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+      .cs-cta-btn--gold { display: inline-flex; align-items: center; gap: 8px; padding: 14px 34px; border-radius: 8px; background: #c3a258; color: #fff; font-weight: 800; font-size: 1rem; text-decoration: none; border: 2px solid #c3a258; transition: background 200ms, transform 200ms; }
+      .cs-cta-btn--gold:hover { background: #b08f45; transform: translateY(-2px); color: #fff; }
+      .cs-cta-btn--outline { display: inline-flex; align-items: center; gap: 8px; padding: 14px 34px; border-radius: 8px; background: transparent; color: #fff; font-weight: 700; font-size: 1rem; text-decoration: none; border: 2px solid rgba(255,255,255,0.5); transition: border-color 200ms, color 200ms, transform 200ms; }
+      .cs-cta-btn--outline:hover { border-color: #e2bc64; color: #e2bc64; transform: translateY(-2px); }
+
+      @media (max-width: 900px) { .cs-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 600px) { .cs-grid { grid-template-columns: 1fr; } .cs-stat { padding: 14px 22px; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); } }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="Bismillah Aafiya home">
+        <span class="brand__name"><span>Bismillah</span> <em>Aafiya</em></span>
+        <span class="brand__tagline">Tour &amp; Travels</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="main-nav__link" href="index.html#home">Home</a>
+        <a class="main-nav__link" href="index.html#umrah-packages">Umrah</a>
+        <a class="main-nav__link" href="index.html#hajj-packages">Hajj</a>
+        <a class="main-nav__link" href="index.html#packages">Packages</a>
+        <a class="main-nav__link" href="guide.html">Guide</a>
+        <a class="main-nav__link" href="about.html">About Us</a>
+        <a class="main-nav__link is-active" href="client-speak.html">Stories</a>
+        <a class="main-nav__link" href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="cs-hero">
+      <div class="cs-hero__bg"></div>
+      <div class="cs-hero__overlay"></div>
+      <div class="cs-hero__content">
+        <span class="kicker">&#10022; Client Speak</span>
+        <h1>Real Stories from <em>Real Pilgrims</em></h1>
+        <p>Hear directly from the families and individuals who trusted Bismillah Aafiya for their sacred journeys to Makkah, Madinah and beyond.</p>
+        <div class="cs-rating">
+          <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span><strong>4.9 / 5</strong> &mdash; Trusted by 500+ pilgrims</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- STORY CARDS -->
+    <section class="cs-stories-section">
+      <div class="cs-section-header">
+        <span class="kicker">&#10022; Testimonials</span>
+        <h2>What Our <em>Pilgrims</em> Say</h2>
+      </div>
+
+      <div class="cs-grid" id="cs-grid">
+
+        <div class="cs-card cs-card--video">
+          <span class="cs-card__tag">&#128249; Umrah 2025</span>
+          <div class="cs-video-thumb">
+            <img src="assets/makkah-kaaba-sunset.png" alt="" />
+            <div class="cs-play-btn">&#9654;</div>
+          </div>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Sab kuch perfect tha. Team ne hame bilkul akela feel nahi hone diya.</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">AK</div>
+            <div><div class="cs-card__name">Abdul Karim</div><div class="cs-card__journey">Umrah &mdash; Delhi, 2025</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <span class="cs-card__tag">&#128331; Umrah 2025</span>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Maine pehle kabhi travel agency pe itna trust nahi kiya tha. Lekin Bismillah Aafiya ne sach mein dil jeet liya. Visa se lekar hotel tak &mdash; sab flawless tha.</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">SK</div>
+            <div><div class="cs-card__name">Salma Khatoon</div><div class="cs-card__journey">Umrah &mdash; UP, 2025</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <span class="cs-card__tag">&#9992;&#65039; Family Group</span>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Hamara poora family group 12 log the. Sabka Umrah aasani se hua. Moazzam bhai ne puri journey mein hamare saath rahe. Jazakallah khair!</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">MH</div>
+            <div><div class="cs-card__name">Mohammad Haris</div><div class="cs-card__journey">Group Umrah &mdash; Delhi, 2025</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card cs-card--video">
+          <span class="cs-card__tag">&#128249; Umrah 2024</span>
+          <div class="cs-video-thumb">
+            <img src="assets/madinah-green-dome.png" alt="" />
+            <div class="cs-play-btn">&#9654;</div>
+          </div>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Madinah ka waqt bilkul shanti se guzra. Agency ne sab arrange kar rakha tha.</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">RB</div>
+            <div><div class="cs-card__name">Rukhsana Begum</div><div class="cs-card__journey">Umrah &mdash; Hyderabad, 2024</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <span class="cs-card__tag">&#129330; First Umrah</span>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Pehli baar Umrah kar raha tha, bahut nervous tha. Lekin team ne har step pe guide kiya. Ab apni ammi ko bhi inka hi package lena hai!</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">ZA</div>
+            <div><div class="cs-card__name">Zaid Ansari</div><div class="cs-card__journey">First Umrah &mdash; Mumbai, 2025</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <span class="cs-card__tag">&#127775; Economy Package</span>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Economy package liya tha, but service bilkul 5-star lagi. Zamzam water se lekar AC bus tak &mdash; sab kuch included tha. Price bhi bahut reasonable.</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">FA</div>
+            <div><div class="cs-card__name">Farhana Anjum</div><div class="cs-card__journey">Economy Umrah &mdash; Lucknow, 2025</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <span class="cs-card__tag">&#128116; Senior Pilgrims</span>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Mere abbu 70 saal ke hain. Team ne unka especially khayal rakha &mdash; wheelchair, slow pace, aur special hotel room. Allah unhe jazaa de.</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">IR</div>
+            <div><div class="cs-card__name">Imran Raza</div><div class="cs-card__journey">Umrah with Senior Parents &mdash; Delhi, 2025</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card cs-card--video">
+          <span class="cs-card__tag">&#128249; Umrah 2025</span>
+          <div class="cs-video-thumb">
+            <img src="assets/karbala-shrine.png" alt="" />
+            <div class="cs-play-btn">&#9654;</div>
+          </div>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Bahut hi achi planning thi. Visa bhi time pe aaya aur flights bhi direct thi.</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">NF</div>
+            <div><div class="cs-card__name">Nazia Fatima</div><div class="cs-card__journey">Umrah &mdash; Kolkata, 2025</div></div>
+          </div>
+        </div>
+
+        <div class="cs-card">
+          <span class="cs-card__tag">&#127769; Ramadan Umrah</span>
+          <div class="cs-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="cs-card__quote">Ramadan mein Umrah karna ek sapna tha. Bismillah Aafiya ne woh sapna poora kar diya. Ek bhi cheez mein koi problem nahi aayi. Highly recommended!</p>
+          <div class="cs-card__author">
+            <div class="cs-card__avatar">AS</div>
+            <div><div class="cs-card__name">Aamir Shaikh</div><div class="cs-card__journey">Ramadan Umrah &mdash; Pune, 2025</div></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cs-cta">
+      <h2>Ready to Write Your <em>Own Story?</em></h2>
+      <p>Join 500+ pilgrims who trusted Bismillah Aafiya for their sacred journey. Contact us today.</p>
+      <div class="cs-cta-btns">
+        <a href="index.html#packages" class="cs-cta-btn--gold">&#128228; View Packages</a>
+        <a href="tel:+919871470261" class="cs-cta-btn--outline">&#128222; Call Us Now</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="rich-site-footer">
+      <div class="container rich-footer-grid">
+        <div class="footer-col footer-col--brand">
+          <a class="brand" href="index.html#home"><span class="brand__name"><span>Bismillah</span> <em>Aafiya</em></span><span class="brand__tagline">Tour &amp; Travels</span></a>
+          <p class="footer-brand-desc">Your trusted partner for spiritual journeys. Premium Umrah &amp; Hajj packages with clarity and care.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#hajj-packages">Hajj Packages</a></li>
+            <li><a href="index.html#umrah-packages">Umrah Packages</a></li>
+            <li><a href="guide.html">Pilgrimage Guide</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Umrah by City</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#packages">Umrah from Delhi</a></li>
+            <li><a href="index.html#packages">Umrah from Mumbai</a></li>
+            <li><a href="index.html#packages">Umrah from Lucknow</a></li>
+            <li><a href="index.html#packages" class="gold-link">View All Cities &#8594;</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col--contact">
+          <h4 class="footer-col-title">Contact Us</h4>
+          <ul class="contact-info-list">
+            <li><span class="icon">&#128222;</span><a href="tel:+919871470261">+91 9871470261</a> / <a href="tel:+919311837790">+91 9311837790</a></li>
+            <li><span class="icon">&#9993;&#65039;</span><a href="mailto:mozzamansari359@gmail.com">mozzamansari359@gmail.com</a></li>
+            <li><span class="icon">&#128205;</span><div><strong>Delhi Office</strong><br />New Seemapuri, E Block, E 301</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-bar">
+        <div class="container flex-between">
+          <p>&copy; 2026 Bismillah Aafiya Tour &amp; Travels. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-actions-group">
+      <a href="https://wa.me/919871470261" target="_blank" rel="noopener" class="float-btn float-btn--whatsapp" aria-label="WhatsApp Us">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.84 9.84 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.27-2.42 5.82a8.19 8.19 0 01-5.82 2.42c-1.46 0-2.89-.38-4.14-1.1l-.3-.17-3.08.81.82-3-.19-.31a8.16 8.16 0 01-1.25-4.38c0-4.54 3.7-8.24 8.24-8.24z"/></svg>
+      </a>
+      <a href="tel:+919871470261" class="float-btn float-btn--call" aria-label="Call Advisor">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      </a>
+    </div>
+
+    <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span></div>
+    <script src="script.js?v=20260801-21"></script>
+    <script>
+      document.querySelectorAll('.cs-card').forEach(function(card) {
+        card.addEventListener('mousemove', function(e) {
+          var rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+        });
+      });
+    </script>
+  </body>
+</html>
